@@ -1,4 +1,3 @@
-## Ingeniero de Software · Fintech
 
 #### Espacio personal dedicado a proyectos independientes, herramientas de desarrollo y documentación técnica.
 
