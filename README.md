@@ -1,9 +1,8 @@
-### Juan Renato Noh
-<sub>Ingeniero de Software · Fintech</sub>
+## Ingeniero de Software · Fintech
 
-> Espacio personal dedicado a proyectos independientes, herramientas de desarrollo y documentación técnica.
+#### Espacio personal dedicado a proyectos independientes, herramientas de desarrollo y documentación técnica.
 
-<br/>
+---
 
 #### Proyectos
 - **[open-iban-registry](https://github.com/juanrenatonoh/open-iban-registry)** — Registro abierto y utilidades para validación/consulta de códigos IBAN.
