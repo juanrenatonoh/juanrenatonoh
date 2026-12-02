@@ -1,15 +1,17 @@
-**Ingeniero de software · Fintech** — Repositorio personal de proyectos independientes, herramientas y guías técnicas.
+### Juan Renato Noh
+<sub>Ingeniero de Software · Fintech</sub>
 
----
+> Espacio personal dedicado a proyectos independientes, herramientas de desarrollo y documentación técnica.
 
-### 🚀 Proyectos
+<br/>
+
+#### Proyectos
 - **[open-iban-registry](https://github.com/juanrenatonoh/open-iban-registry)** — Registro abierto y utilidades para validación/consulta de códigos IBAN.
 - **[aws-local-kit](https://github.com/juanrenatonoh/aws-local-kit)** — Kit de herramientas para desarrollo y pruebas locales con servicios de AWS.
 
-### 🧰 Utilidades
+#### Utilidades
 - **[ai-assets](https://github.com/juanrenatonoh/ai-assets)** — Recursos, prompts y herramientas de apoyo para flujos con IA.
 
-### 📚 Tutoriales
+#### Tutoriales
 - **[empezando-con-spring-batch](https://github.com/juanrenatonoh/empezando-con-spring-batch)** — Guía práctica de introducción al procesamiento por lotes con Spring Batch.
 - **[springdoc-con-springboot](https://github.com/juanrenatonoh/springdoc-con-springboot)** — Documentación de APIs REST usando SpringDoc y OpenAPI en Spring Boot.
-
