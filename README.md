@@ -4,7 +4,7 @@
     Espacio dedicado a mis proyectos de código y tutoriales.
   </p>
   <p>
-    🌐 <a href="https://juanrenatonoh.com">juanrenatonoh.com</a> &nbsp;•&nbsp;
+    🌐 <a href="https://juanrenatonoh.com">Mi sitio</a> &nbsp;•&nbsp;
     💼 <a href="https://www.linkedin.com/in/juanrenatonoh/">LinkedIn</a>
   </p>
 </div>
