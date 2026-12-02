@@ -1,12 +1,10 @@
 ## Hola 👋
 
-### 👤 Personal
-- [Sitio personal](https://github.com/juanrenatonoh/juanrenatonoh.github.io)
-- [Perfil de GitHub](https://github.com/juanrenatonoh/juanrenatonoh)
 
 ### 🚀 Proyectos
-- [resumen-campeche](https://github.com/juanrenatonoh/resumen-campeche)
+
 - [open-iban-registry](https://github.com/juanrenatonoh/open-iban-registry)
+- [aws-local-kit](https://github.com/juanrenatonoh/resumen-campeche)
 
 ### 🧰 Utilidades
 - [ai-assets](https://github.com/juanrenatonoh/ai-assets)
