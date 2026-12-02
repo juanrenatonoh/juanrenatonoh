@@ -1,11 +1,13 @@
-<br>
-
-<p align="center">
-  Espacio personal dedicado a mis proyectos personales y tutoriales.<br>
-  Mi sitio  en <a href="https://juanrenatonoh.com">juanrenatonoh.com</a>
-</p>
-
-<br>
+<div align="center">
+  <h3>Juan Renato Noh</h3>
+  <p>
+    Espacio dedicado a mis proyectos de código y tutoriales.
+  </p>
+  <p>
+    🌐 <a href="https://juanrenatonoh.com">juanrenatonoh.com</a> &nbsp;•&nbsp;
+    💼 <a href="https://www.linkedin.com/in/TU-USUARIO/">LinkedIn</a>
+  </p>
+</div>
 
 ---
 
