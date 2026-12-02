@@ -4,7 +4,7 @@
 ### 🚀 Proyectos
 
 - [open-iban-registry](https://github.com/juanrenatonoh/open-iban-registry)
-- [aws-local-kit](https://github.com/juanrenatonoh/resumen-campeche)
+- [aws-local-kit](https://github.com/juanrenatonoh/aws-local-kit)
 
 ### 🧰 Utilidades
 - [ai-assets](https://github.com/juanrenatonoh/ai-assets)
