@@ -5,7 +5,7 @@
   </p>
   <p>
     🌐 <a href="https://juanrenatonoh.com">juanrenatonoh.com</a> &nbsp;•&nbsp;
-    💼 <a href="https://www.linkedin.com/in/TU-USUARIO/">LinkedIn</a>
+    💼 <a href="https://www.linkedin.com/in/juanrenatonoh/">LinkedIn</a>
   </p>
 </div>
 
