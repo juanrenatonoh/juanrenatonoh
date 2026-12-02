@@ -1,7 +1,7 @@
 <br>
 
 <p align="center">
-  Espacio personal dedicado a proyectos independientes, herramientas de desarrollo y documentación técnica.<br>
+  Espacio personal dedicado a mis proyectos personales y tutoriales.<br>
   Mi sitio  en <a href="https://juanrenatonoh.com">juanrenatonoh.com</a>
 </p>
 
